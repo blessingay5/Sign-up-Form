@@ -1,0 +1,43 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('font/Norse.woff2') format('woff2'),
+        url('font/Norse.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Norse', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+}
+.leftside {
+    background-image: url('photo1.jpg');
+    width: 35vw;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+}
+.rightside {
+    display: flex;
+    flex-direction: column;
+    width: 65vw;
+    margin-left: 50px;
+ 
+}
+
+input:focus {
+    border-color:  blue;
+}
+.names, .contact, .passwords {
+    display: flex;
+    margin-bottom: 15px;
+}
